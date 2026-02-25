@@ -1,0 +1,6 @@
+bai2.c:59:6:EXTI3_IRQHandler	8	static
+bai2.c:70:5:main	8	static
+bai2.c:91:13:Led_Init	16	static
+bai2.c:106:13:Interrupt_Init	32	static
+bai2.c:138:13:delay	16	static
+bai2.c:143:13:LedControl_Status	16	static

@@ -1,0 +1,6 @@
+bai2.c:63:5:main	16	static
+bai2.c:90:8:delay	16	static
+bai2.c:101:15:buzzer_Init	16	static
+bai2.c:130:15:button_Init	16	static
+bai2.c:161:15:buzzerControlSetStatus	16	static
+bai2.c:179:13:buttonReadStatus	24	static

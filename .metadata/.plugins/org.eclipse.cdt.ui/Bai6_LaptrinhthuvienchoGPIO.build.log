@@ -1,0 +1,119 @@
+21:40:13 **** Incremental Build of configuration Debug for project Bai6_LaptrinhthuvienchoGPIO ****
+make -j8 all 
+arm-none-eabi-gcc "D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.d" -MT"SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o"
+arm-none-eabi-gcc "D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.d" -MT"SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o"
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:8:17: error: expected '=', ',', ';', 'asm' or '__attribute__' before '.' token
+    8 | stm32f401re_gpio.c
+      |                 ^
+In file included from d:\dataappkoxoa\stm32cubeide_1.7.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.9-2020-q2-update.win32_2.0.0.202105311346\tools\arm-none-eabi\include\stdint.h:14,
+                 from d:\dataappkoxoa\stm32cubeide_1.7.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.9-2020-q2-update.win32_2.0.0.202105311346\tools\lib\gcc\arm-none-eabi\9.3.1\include\stdint.h:9,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:23:
+d:\dataappkoxoa\stm32cubeide_1.7.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.9-2020-q2-update.win32_2.0.0.202105311346\tools\arm-none-eabi\include\sys\_stdint.h:20:9: error: unknown type name '__int8_t'
+   20 | typedef __int8_t int8_t ;
+      |         ^~~~~~~~
+In file included from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:24:
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.h:1:17: error: expected '=', ',', ';', 'asm' or '__attribute__' before '.' token
+    1 | stm32f401re_gpio.h
+      |                 ^
+In file included from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.h:16,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:24:
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:134:4: warning: data definition has no type or storage class
+  134 |  } IRQn_Type;
+      |    ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:134:4: warning: type defaults to 'int' in declaration of 'IRQn_Type' [-Wimplicit-int]
+In file included from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:140,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.h:16,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:24:
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1547:37: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1547 | __STATIC_INLINE void NVIC_EnableIRQ(IRQn_Type IRQn)
+      |                                     ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1559:38: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1559 | __STATIC_INLINE void NVIC_DisableIRQ(IRQn_Type IRQn)
+      |                                      ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1575:45: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1575 | __STATIC_INLINE uint32_t NVIC_GetPendingIRQ(IRQn_Type IRQn)
+      |                                             ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1587:41: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1587 | __STATIC_INLINE void NVIC_SetPendingIRQ(IRQn_Type IRQn)
+      |                                         ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1599:43: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1599 | __STATIC_INLINE void NVIC_ClearPendingIRQ(IRQn_Type IRQn)
+      |                                           ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1614:41: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1614 | __STATIC_INLINE uint32_t NVIC_GetActive(IRQn_Type IRQn)
+      |                                         ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1629:39: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1629 | __STATIC_INLINE void NVIC_SetPriority(IRQn_Type IRQn, uint32_t priority)
+      |                                       ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1651:43: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1651 | __STATIC_INLINE uint32_t NVIC_GetPriority(IRQn_Type IRQn)
+      |                                           ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h: In function 'SysTick_Config':
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:3: warning: implicit declaration of function 'NVIC_SetPriority'; did you mean 'NVIC_DecodePriority'? [-Wimplicit-function-declaration]
+ 1765 |   NVIC_SetPriority (SysTick_IRQn, (1UL << __NVIC_PRIO_BITS) - 1UL); /* set Priority for Systick Interrupt */
+      |   ^~~~~~~~~~~~~~~~
+      |   NVIC_DecodePriority
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:21: error: 'SysTick_IRQn' undeclared (first use in this function); did you mean 'SysTick_Type'?
+ 1765 |   NVIC_SetPriority (SysTick_IRQn, (1UL << __NVIC_PRIO_BITS) - 1UL); /* set Priority for Systick Interrupt */
+      |                     ^~~~~~~~~~~~
+      |                     SysTick_Type
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:21: note: each undeclared identifier is reported only once for each function it appears in
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c:1:16: error: expected '=', ',', ';', 'asm' or '__attribute__' before '.' token
+    1 | stm32f401re_rcc.c
+      |                ^
+In file included from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_rcc.h:22,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c:16:
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:134:4: warning: data definition has no type or storage class
+  134 |  } IRQn_Type;
+      |    ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:134:4: warning: type defaults to 'int' in declaration of 'IRQn_Type' [-Wimplicit-int]
+In file included from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:140,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_rcc.h:22,
+                 from D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c:16:
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1547:37: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1547 | __STATIC_INLINE void NVIC_EnableIRQ(IRQn_Type IRQn)
+      |                                     ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1559:38: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1559 | __STATIC_INLINE void NVIC_DisableIRQ(IRQn_Type IRQn)
+      |                                      ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1575:45: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1575 | __STATIC_INLINE uint32_t NVIC_GetPendingIRQ(IRQn_Type IRQn)
+      |                                             ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1587:41: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1587 | __STATIC_INLINE void NVIC_SetPendingIRQ(IRQn_Type IRQn)
+      |                                         ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1599:43: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1599 | __STATIC_INLINE void NVIC_ClearPendingIRQ(IRQn_Type IRQn)
+      |                                           ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1614:41: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1614 | __STATIC_INLINE uint32_t NVIC_GetActive(IRQn_Type IRQn)
+      |                                         ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1629:39: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1629 | __STATIC_INLINE void NVIC_SetPriority(IRQn_Type IRQn, uint32_t priority)
+      |                                       ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1651:43: error: expected declaration specifiers or '...' before 'IRQn_Type'
+ 1651 | __STATIC_INLINE uint32_t NVIC_GetPriority(IRQn_Type IRQn)
+      |                                           ^~~~~~~~~
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h: In function 'SysTick_Config':
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:3: warning: implicit declaration of function 'NVIC_SetPriority'; did you mean 'NVIC_DecodePriority'? [-Wimplicit-function-declaration]
+ 1765 |   NVIC_SetPriority (SysTick_IRQn, (1UL << __NVIC_PRIO_BITS) - 1UL); /* set Priority for Systick Interrupt */
+      |   ^~~~~~~~~~~~~~~~
+      |   NVIC_DecodePriority
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:21: error: 'SysTick_IRQn' undeclared (first use in this function); did you mean 'SysTick_Type'?
+ 1765 |   NVIC_SetPriority (SysTick_IRQn, (1UL << __NVIC_PRIO_BITS) - 1UL); /* set Priority for Systick Interrupt */
+      |                     ^~~~~~~~~~~~
+      |                     SysTick_Type
+D:/He thong nhung IoT/SDK_1.0.3_NUCLEO-F401RE-20260225T014116Z-1-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:1765:21: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/subdir.mk:22: SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: *** [SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/subdir.mk:24: SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+21:40:14 Build Failed. 25 errors, 6 warnings. (took 946ms)
+
